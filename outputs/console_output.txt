@@ -1,0 +1,27 @@
+Shape: (1000, 22) | Missing: 0 | Default rate: 0.3
+            purpose  loans  default_pct
+         retraining     50         44.0
+furniture/equipment     12         41.7
+          car (new)    234         38.0
+          education     22         36.4
+             others     97         35.1
+            repairs     12         33.3
+   radio/television    181         32.0
+domestic appliances    280         22.1
+         car (used)    103         16.5
+           business      9         11.1 
+
+                                    status  loans  default_pct
+                              ... < 100 DM    274         49.3
+                         0 <= ... < 200 DM    269         39.0
+... >= 200 DM / salary for at least 1 year     63         22.2
+                       no checking account    394         11.7 
+
+ default  loans  avg_amount  avg_months
+       0    700      2985.0        19.2
+       1    300      3938.0        24.9 
+
+              Model  CV ROC AUC  Accuracy  Precision  Recall    F1  ROC AUC
+Logistic Regression       0.757     0.732      0.537   0.773 0.634    0.804
+      Random Forest       0.785     0.736      0.549   0.667 0.602    0.802 
+Selected model: Random Forest
